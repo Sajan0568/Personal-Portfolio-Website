@@ -1,0 +1,23 @@
+
+> sajanclicks-portfolio@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.15
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 10.7s (1300 modules)
+ GET / 200 in 11038ms
+ GET / 200 in 3092ms
+ GET /_next/static/webpack/c4e52bfe1cded0dd.webpack.hot-update.json 404 in 11169ms
+ GET / 200 in 231ms
+ GET / 200 in 77ms
+ ✓ Compiled in 1013ms (1325 modules)
+ ✓ Compiled /icon.png in 455ms (716 modules)
+ GET /icon.png?ccd24894fa742548 200 in 537ms
+ GET /icon.png?ccd24894fa742548 200 in 568ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1858ms (1536 modules)
