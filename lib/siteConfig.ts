@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name:'Sajan Chhetri', brand:'SajanClicks', role:'AI Marketing Expert & Consultant', email:'mail@sajanclicks.com', phone:'+977 9701417023', location:'Bharatpur, Chitwan, Nepal', tagline:'Simple marketing. Smarter growth.', experience:'2+ years', clients:'14+', revenue:'Rs. 25L+', roi:'2.8x',
+  name:'Sajan Chhetri', brand:'SajanClicks', role:'AI Marketing Expert & Consultant', email:'mail@sajanclicks.com', phone:'+977 9701417023', location:'Bharatpur, Chitwan, Nepal', tagline:'Simple marketing. Smarter growth.',
   services:[
     {slug:'ai-marketing-strategy', icon:'◎', title:'AI Marketing Strategy', short:'A simple plan to use AI in the right places and grow with less guesswork.', result:'A clear plan for better marketing.'},
     {slug:'content-automation', icon:'✦', title:'Content Automation', short:'Create useful content faster while keeping your brand voice warm and human.', result:'More content. Less stress.'},
