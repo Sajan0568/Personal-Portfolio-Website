@@ -5,3 +5,5 @@ out
 .env*
 !.env.example
 npm-debug.log*
+dev-server.log
+dev-server.error.log
