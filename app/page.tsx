@@ -1,16 +1,23 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowUpRight, Quote, Sparkles } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '../lib/siteConfig';
 import { SectionHeading } from '../components/SectionHeading';
 import { ServiceCard } from '../components/ServiceCard';
 import { Reveal } from '../components/Motion';
 import { BookingCTA } from '../components/BookingCTA';
+import { ToolsTechnologies } from '../components/ToolsTechnologies';
 
 const posts = [
   ['AI Strategy', 'How to use AI without losing your human voice', 'Simple ways to use AI while keeping your brand warm and real.', '08.04.25'],
   ['Content', 'A content plan you can actually follow', 'A friendly weekly system for showing up online with less stress.', '24.03.25'],
   ['Ad Growth', 'The small ad changes that save money', 'Better testing, better messages, and smarter budget choices.', '12.02.25']
+];
+
+const processSteps = [
+  ['01', 'Understand Your Business', 'Learn about your business, customers, challenges, and goals.'],
+  ['02', 'Build Your Strategy', 'Create a practical marketing plan based on your business needs.'],
+  ['03', 'Execute & Improve', 'Put the strategy into action, track performance, and improve what matters.']
 ];
 
 export default function Home() {
@@ -22,11 +29,11 @@ export default function Home() {
       </div>
     </section>
     <section className="border-y border-[var(--line)] py-5"><div className="container"><div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-center text-xs font-semibold text-[var(--muted)] sm:text-sm"><span>AI-Powered Strategy</span><span aria-hidden="true">·</span><span>Performance Marketing</span><span aria-hidden="true">·</span><span>Smarter Growth</span></div></div></section>
-    <section className="py-24 md:py-32"><div className="container"><SectionHeading eyebrow="What I do" title="Marketing help that feels clear and useful." body="No confusing words. No random tools. Just a simple plan that helps you move forward."/><div className="mt-16 grid gap-x-12 md:grid-cols-2">{siteConfig.services.map((s, i) => <ServiceCard key={s.slug} service={s} index={i}/>)}</div></div></section>
+    <section className="py-24 md:py-32"><div className="container"><SectionHeading eyebrow="WHAT I DO" title="Marketing systems built to help your business grow." body="From attracting potential customers to converting enquiries, I help businesses build smarter digital marketing systems using strategy, advertising, and AI."/><div className="mt-16 grid gap-x-12 md:grid-cols-2">{siteConfig.services.map((s, i) => <ServiceCard key={s.slug} service={s} index={i}/>)}</div></div></section>
     <section className="bg-[var(--cyan)] py-24 md:py-32"><div className="container grid gap-12 md:grid-cols-[.8fr_1.2fr] md:items-end"><Reveal><p className="eyebrow text-[var(--navy)]">A little context</p><h2 className="display mt-5 text-5xl md:text-7xl">Meet Sajan.</h2></Reveal><Reveal><p className="max-w-2xl text-xl leading-8 text-[var(--navy)]">I am Sajan, an AI marketing consultant from Bharatpur, Chitwan. I help Nepali businesses get more from their marketing with clear ideas, useful tools, and honest advice.</p><Link className="mt-8 inline-flex items-center gap-2 border-b border-[var(--navy)] pb-2 text-sm font-bold" href="/about">More about me <ArrowUpRight size={15}/></Link></Reveal></div></section>
     <section className="bg-[var(--navy)] py-24 md:py-32"><div className="container"><SectionHeading light eyebrow="THE APPROACH" title="Practical marketing. Smarter execution." body="We combine digital marketing strategy, AI, and technology to help businesses build better marketing systems."/><div className="mt-16 grid gap-x-12 gap-y-0 border-t border-slate-600 md:grid-cols-2">{[['01','Meta Ads','Campaign strategy and optimization.'],['02','Websites','Websites and conversion-focused landing pages.'],['03','AI Marketing','AI-assisted marketing workflows.'],['04','Marketing Strategy','Practical plans built around business goals.']].map(([number, title, description]) => <div key={number} className="border-b border-slate-600 py-8 md:even:pl-10"><p className="mono text-sm text-[var(--cyan)]">{number}</p><h3 className="mt-4 text-2xl font-bold text-white">{title}</h3><p className="mt-3 max-w-sm leading-7 text-slate-300">{description}</p></div>)}</div></div></section>
-    <section className="py-24 md:py-32"><div className="container"><SectionHeading eyebrow="Client notes" title="Good work should feel good to work with."/><div className="mt-16 grid gap-8 md:grid-cols-3">{siteConfig.testimonials.map((t, i) => <Reveal key={t.name} delay={i * .1}><div className="flex h-full flex-col justify-between border-t-2 border-[var(--coral)] pt-6"><Quote className="text-[var(--coral)]" size={22}/><p className="mt-6 text-lg leading-8">“{t.quote}”</p><div className="mt-8 text-sm"><p className="font-bold">{t.name}</p><p className="text-[var(--muted)]">{t.role}</p></div></div></Reveal>)}</div></div></section>
-    <section className="border-y border-[var(--line)] py-12"><div className="container"><div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm font-bold text-[var(--muted)] md:justify-between">{siteConfig.tools.map(t => <span key={t}>{t}</span>)}</div></div></section>
+    <section className="py-24 md:py-32"><div className="container"><SectionHeading eyebrow="THE PROCESS" title="Good marketing starts with understanding your business." body="No confusing promises. Just a clear process, practical strategies, and thoughtful execution."/><div className="mt-16 grid gap-8 md:grid-cols-3">{processSteps.map(([number, title, description], i) => <Reveal key={number} delay={i * .08}><div className="h-full border-t-2 border-[var(--coral)] pt-6"><p className="mono text-sm text-[var(--coral)]">{number}</p><h3 className="mt-6 text-xl font-bold leading-7">{title}</h3><p className="mt-4 text-sm leading-7 text-[var(--muted)]">{description}</p></div></Reveal>)}</div></div></section>
+    <ToolsTechnologies/>
     <section className="py-24 md:py-32"><div className="container"><div className="flex items-end justify-between gap-6"><SectionHeading eyebrow="From the notebook" title="Simple ideas for better marketing."/><Link className="hidden items-center gap-2 text-sm font-bold md:flex" href="/blog">View all posts <ArrowUpRight size={15}/></Link></div><div className="mt-16 grid gap-8 md:grid-cols-3">{posts.map(([tag, title, excerpt, date], i) => <Reveal key={title} delay={i * .1}><Link href="/blog" className="group"><div className="mb-6 aspect-[1.4] overflow-hidden rounded-2xl bg-[var(--navy)] p-6"><div className="flex h-full items-end justify-between"><span className="eyebrow text-[var(--cyan)]">{tag}</span><span className="text-6xl text-[var(--coral)] transition group-hover:rotate-12">✦</span></div></div><p className="mono text-[10px] text-[var(--muted)]">{date}</p><h3 className="mt-3 text-xl font-bold leading-7 group-hover:text-[var(--coral)]">{title}</h3><p className="mt-3 text-sm leading-6 text-[var(--muted)]">{excerpt}</p></Link></Reveal>)}</div></div></section>
     <BookingCTA/>
   </main>;
